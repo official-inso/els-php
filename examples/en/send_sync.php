@@ -6,7 +6,7 @@ declare(strict_types=1);
  * Guaranteed delivery: sendSync() blocks until the server confirms. Use for the
  * rare critical event you cannot afford to lose to a crash before the flush.
  */
-require __DIR__ . '/../vendor/autoload.php';
+require __DIR__ . '/../../vendor/autoload.php';
 
 use Inso\Els\Client;
 use Inso\Els\Level;

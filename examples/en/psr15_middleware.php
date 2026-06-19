@@ -12,7 +12,7 @@ declare(strict_types=1);
  *
  * Requires psr/http-server-middleware.
  */
-require __DIR__ . '/../vendor/autoload.php';
+require __DIR__ . '/../../vendor/autoload.php';
 
 use Inso\Els\Client;
 use Inso\Els\Integration\Psr15Middleware;

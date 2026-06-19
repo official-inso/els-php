@@ -125,10 +125,10 @@ $app->add(new Inso\Els\Integration\Psr15Middleware($els, logRequests: true));
 ```
 
 **Laravel** — зарегистрируйте `Inso\Els\Integration\LaravelServiceProvider` и пробросьте
-исключения из обработчика (`app('els')->captureException($e)`). См. [`examples/laravel.php`](examples/laravel.php).
+исключения из обработчика (`app('els')->captureException($e)`). См. [`examples/laravel.php`](examples/ru/laravel.php).
 
 **Symfony** — пометьте `Inso\Els\Integration\SymfonyExceptionListener` тегом `kernel.event_subscriber`.
-См. [`examples/symfony.php`](examples/symfony.php).
+См. [`examples/symfony.php`](examples/ru/symfony.php).
 
 ## Миграция
 
@@ -145,7 +145,7 @@ $app->add(new Inso\Els\Integration\Psr15Middleware($els, logRequests: true));
 
 ## Примеры
 
-Запускаемые скрипты в [`examples/`](examples): quickstart, levels, send_sync, user_context,
+Запускаемые скрипты в [`examples/ru/`](examples/ru): quickstart, levels, send_sync, user_context,
 request_context, monolog_handler, psr15_middleware, laravel, symfony, filtering_sampling,
 before_send_redaction, graceful_shutdown, health_and_stats.
 

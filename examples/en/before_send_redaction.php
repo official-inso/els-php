@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 /** Scrub PII / drop noise with a beforeSend hook (return null to drop). */
-require __DIR__ . '/../vendor/autoload.php';
+require __DIR__ . '/../../vendor/autoload.php';
 
 use Inso\Els\Client;
 use Inso\Els\ErrorEntry;

@@ -6,7 +6,7 @@ declare(strict_types=1);
  * Enrich events with the current HTTP request (url, user agent, language,
  * referrer, http.* meta). Works from a plain $_SERVER or a PSR-7 request.
  */
-require __DIR__ . '/../vendor/autoload.php';
+require __DIR__ . '/../../vendor/autoload.php';
 
 use Inso\Els\Client;
 use Inso\Els\Context;

@@ -131,10 +131,10 @@ $app->add(new Inso\Els\Integration\Psr15Middleware($els, logRequests: true));
 ```
 
 **Laravel** — register `Inso\Els\Integration\LaravelServiceProvider` and forward exceptions
-from your handler (`app('els')->captureException($e)`). See [`examples/laravel.php`](examples/laravel.php).
+from your handler (`app('els')->captureException($e)`). See [`examples/laravel.php`](examples/en/laravel.php).
 
 **Symfony** — tag `Inso\Els\Integration\SymfonyExceptionListener` as a `kernel.event_subscriber`.
-See [`examples/symfony.php`](examples/symfony.php).
+See [`examples/symfony.php`](examples/en/symfony.php).
 
 ## Migration
 
@@ -154,18 +154,18 @@ widget; just feed it your build identifier.
 
 Runnable scripts in [`examples/`](examples):
 
-- [`quickstart.php`](examples/quickstart.php) — init, capture, flush
-- [`levels.php`](examples/levels.php) — severity shortcuts
-- [`send_sync.php`](examples/send_sync.php) — guaranteed delivery
-- [`user_context.php`](examples/user_context.php) — `setUser` / tags
-- [`request_context.php`](examples/request_context.php) — HTTP request enrichment
-- [`monolog_handler.php`](examples/monolog_handler.php) — Monolog integration
-- [`psr15_middleware.php`](examples/psr15_middleware.php) — PSR-15 middleware
-- [`laravel.php`](examples/laravel.php) / [`symfony.php`](examples/symfony.php) — framework wiring
-- [`filtering_sampling.php`](examples/filtering_sampling.php) — `minLevel` / `sampleRate`
-- [`before_send_redaction.php`](examples/before_send_redaction.php) — PII scrubbing
-- [`graceful_shutdown.php`](examples/graceful_shutdown.php) — flush / FastCGI
-- [`health_and_stats.php`](examples/health_and_stats.php) — health check & counters
+- [`quickstart.php`](examples/en/quickstart.php) — init, capture, flush
+- [`levels.php`](examples/en/levels.php) — severity shortcuts
+- [`send_sync.php`](examples/en/send_sync.php) — guaranteed delivery
+- [`user_context.php`](examples/en/user_context.php) — `setUser` / tags
+- [`request_context.php`](examples/en/request_context.php) — HTTP request enrichment
+- [`monolog_handler.php`](examples/en/monolog_handler.php) — Monolog integration
+- [`psr15_middleware.php`](examples/en/psr15_middleware.php) — PSR-15 middleware
+- [`laravel.php`](examples/en/laravel.php) / [`symfony.php`](examples/en/symfony.php) — framework wiring
+- [`filtering_sampling.php`](examples/en/filtering_sampling.php) — `minLevel` / `sampleRate`
+- [`before_send_redaction.php`](examples/en/before_send_redaction.php) — PII scrubbing
+- [`graceful_shutdown.php`](examples/en/graceful_shutdown.php) — flush / FastCGI
+- [`health_and_stats.php`](examples/en/health_and_stats.php) — health check & counters
 
 ## Why ELS
 

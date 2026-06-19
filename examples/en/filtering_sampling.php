@@ -6,7 +6,7 @@ declare(strict_types=1);
  * Volume control: minLevel drops anything below the threshold; sampleRate keeps
  * a fraction of events (critical events are never sampled out).
  */
-require __DIR__ . '/../vendor/autoload.php';
+require __DIR__ . '/../../vendor/autoload.php';
 
 use Inso\Els\Client;
 use Inso\Els\Level;

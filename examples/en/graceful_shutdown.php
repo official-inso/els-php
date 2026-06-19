@@ -6,7 +6,7 @@ declare(strict_types=1);
  * Graceful shutdown. The client flushes automatically at request end; for
  * FastCGI you can return the response first and ship logs afterwards.
  */
-require __DIR__ . '/../vendor/autoload.php';
+require __DIR__ . '/../../vendor/autoload.php';
 
 use Inso\Els\Client;
 

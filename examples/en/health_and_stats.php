@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 /** Operational helpers: reachability check and runtime counters. */
-require __DIR__ . '/../vendor/autoload.php';
+require __DIR__ . '/../../vendor/autoload.php';
 
 use Inso\Els\Client;
 
