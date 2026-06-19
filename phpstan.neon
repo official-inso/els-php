@@ -1,0 +1,10 @@
+parameters:
+    level: 8
+    paths:
+        - src
+    # Framework adapters reference classes from laravel/symfony, which are not
+    # dev-dependencies (kept light). They are only loaded inside a real app.
+    excludePaths:
+        - src/Integration/LaravelServiceProvider.php
+        - src/Integration/SymfonyExceptionListener.php
+    treatPhpDocTypesAsCertain: false
