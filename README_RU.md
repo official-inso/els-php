@@ -1,6 +1,6 @@
 # ELS PHP SDK
 
-[![Packagist](https://img.shields.io/badge/packagist-inso%2Fels-blue)](https://els.insoweb.ru)
+[![GitHub](https://img.shields.io/badge/github-official--inso%2Fels--php-blue)](https://github.com/official-inso/els-php)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![PHP](https://img.shields.io/badge/php-%3E%3D8.1-777bb4)](composer.json)
 
@@ -21,8 +21,11 @@ ELS включает встроенную админ-панель. Каждое 
 
 ## Установка
 
+Пока распространяется через GitHub (на Packagist ещё не опубликован) — подключите как Composer VCS-репозиторий:
+
 ```bash
-composer require inso/els
+composer config repositories.els vcs https://github.com/official-inso/els-php
+composer require inso/els:^0.5
 ```
 
 Без runtime-зависимостей кроме `ext-curl`, `ext-json` и интерфейса `psr/log`. PHP 8.1+.

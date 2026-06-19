@@ -1,6 +1,6 @@
 # ELS PHP SDK
 
-[![Packagist](https://img.shields.io/badge/packagist-inso%2Fels-blue)](https://els.insoweb.ru)
+[![GitHub](https://img.shields.io/badge/github-official--inso%2Fels--php-blue)](https://github.com/official-inso/els-php)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![PHP](https://img.shields.io/badge/php-%3E%3D8.1-777bb4)](composer.json)
 
@@ -23,8 +23,11 @@ Don't have an API key yet? **[Sign up at lk.insoweb.ru](https://lk.insoweb.ru)**
 
 ## Install
 
+Distributed via GitHub for now (not yet on Packagist) — register it as a Composer VCS repository:
+
 ```bash
-composer require inso/els
+composer config repositories.els vcs https://github.com/official-inso/els-php
+composer require inso/els:^0.5
 ```
 
 No runtime dependencies beyond `ext-curl`, `ext-json` and the `psr/log` interface. PHP 8.1+.
